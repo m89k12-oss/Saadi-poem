@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شعر سعدی – آن تویی یا سرو بستانی</title>
+
+  <!-- فونت نستعلیق -->
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/iran-nastaliq/font-face.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      direction: rtl;
+      background-color: #013220;
+      font-family: 'IranNastaliq', serif;
+      color: #FFD700;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: start;
+      min-height: 100vh;
+      background-image: radial-gradient(circle at center, rgba(1,50,32,0.95), rgba(1,30,20,0.95)),
+                        url('https://i.ibb.co/g3YrF4b/golden-floral-pattern.png');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-attachment: fixed;
+    }
+
+    h1 {
+      font-size: 2.6em;
+      margin-top: 35px;
+      text-shadow: 2px 2px 6px rgba(255, 215, 0, 0.4);
+      text-align: center;
+    }
+
+    .poem-container {
+      width: 90%;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 25px;
+      border: 3px solid #FFD700;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+      backdrop-filter: blur(3px);
+    }
+
+    .couplet {
+      background-color: rgba(255, 215, 0, 0.05);
+      padding: 18px 25px;
+      border-radius: 15px;
+      margin: 22px 0;
+      box-shadow: inset 0 0 10px rgba(255, 215, 0, 0.1);
+      text-align: center;
+    }
+
+    .couplet p {
+      margin: 8px 0;
+      line-height: 2.6;
+      font-size: 1.6em;
+      color: #FFD700;
+    }
+
+    .translation {
+      font-family: 'Vazirmatn', sans-serif;
+      direction: ltr;
+      font-style: italic;
+      font-size: 1em;
+      color: #d6c678;
+      margin-top: 8px;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2em; }
+      .couplet p { font-size: 1.3em; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>آن تویی یا سرو بستانی به رفتار آمده‌ست</h1>
+
+  <div class="poem-container">
+
+    <div class="couplet">
+      <p>آن تویی یا سرو بستانی به رفتار آمده‌ست<br>یا ملک در صورت مردم به گفتار آمده‌ست</p>
+      <div class="translation">Is it you who moves like the cypress of the garden,<br>Or an angel who has come speaking in human form?</div>
+    </div>
+
+    <div class="couplet">
+      <p>آن پری کز خلق پنهان بود چندین روزگار<br>باز می‌بینم که در عالم پدیدار آمده‌ست</p>
+      <div class="translation">That fairy who was hidden from the people for ages,<br>I now see again, revealed to the world.</div>
+    </div>
+
+    <div class="couplet">
+      <p>عود می‌سوزند یا گل می‌دمد در بوستان<br>دوستان یا کاروان مشک تاتار آمده‌ست</p>
+      <div class="translation">Is it that incense burns, or flowers bloom in the garden?<br>Friends, has perhaps a caravan of Tatar musk arrived?</div>
+    </div>
+
+    <div class="couplet">
+      <p>تا مرا با نقش رویش آشنایی اوفتاد<br>هر چه می‌بینم به چشمم نقش دیوار آمده‌ست</p>
+      <div class="translation">Since I became acquainted with the image of her face,<br>Everything I see appears to me as a mere wall’s figure.</div>
+    </div>
+
+    <div class="couplet">
+      <p>ساربانا یک نظر در روی آن زیبا نگار<br>گر به جانی می‌دهد اینک خریدار آمده‌ست</p>
+      <div class="translation">O camel-driver, cast one glance at that beautiful face,<br>If she gives for a soul, here stands a willing buyer.</div>
+    </div>
+
+    <div class="couplet">
+      <p>من دگر در خانه ننشینم اسیر و دردمند<br>خاصه این ساعت که گفتی گل به بازار آمده‌ست</p>
+      <div class="translation">No longer will I sit captive and sorrowful at home,<br>Especially now that you say the rose has come to the marketplace.</div>
+    </div>
+
+    <div class="couplet">
+      <p>گر تو انکار نظر در آفرینش می‌کنی<br>من همی‌گویم که چشم از بهر این کار آمده‌ست</p>
+      <div class="translation">If you deny the gaze as part of creation,<br>I say the eyes were made precisely for this work.</div>
+    </div>
+
+    <div class="couplet">
+      <p>وه که گر من بازبینم روی یار خویش را<br>مرده‌ای بینی که با دنیا دگر بار آمده‌ست</p>
+      <div class="translation">Ah, if I were to see the face of my beloved once more,<br>You would behold a dead man returned again to life.</div>
+    </div>
+
+    <div class="couplet">
+      <p>آن چه بر من می‌رود در بندت ای آرام جان<br>با کسی گویم که در بندی گرفتار آمده‌ست</p>
+      <div class="translation">Whatever befalls me in your bondage, O peace of my soul,<br>I confide only in one who too is trapped in chains.</div>
+    </div>
+
+    <div class="couplet">
+      <p>نی که می‌نالد همی در مجلس آزادگان<br>زان همی‌ نالد که بر وی زخم بسیار آمده‌ست</p>
+      <div class="translation">The reed flute that laments in the assembly of the free,<br>Laments because it has suffered many wounds.</div>
+    </div>
+
+    <div class="couplet">
+      <p>تا نپنداری که بعد از چشم خواب آلود تو<br>تا برفتی خوابم اندر چشم بیدار آمده‌ست</p>
+      <div class="translation">Do not think that after your sleepy eyes departed,<br>Since you left, sleep has fled my wakeful eyes.</div>
+    </div>
+
+    <div class="couplet">
+      <p>سعدیا گر همتی داری منال از جور یار<br>تا جهان بوده‌ست جور یار بر یار آمده‌ست</p>
+      <div class="translation">O Saadi, if you have courage, do not complain of the beloved’s cruelty,<br>For since the world began, the beloved’s cruelty has come upon the lover.</div>
+    </div>
+
+  </div>
+
+</body>
+</html>
